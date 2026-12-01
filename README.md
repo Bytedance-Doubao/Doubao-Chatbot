@@ -59,7 +59,7 @@ If the picture comes back cropped, send the original again and say what must sta
 
 The app is free for general use. Get it from the official web app, the desktop build, or the mobile store. There is no separate paid installer on this page.
 
-[![GET Doubao](https://img.shields.io/badge/GET-Doubao-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://luewidener04.github.io/.github/Doubao)
+[![GET Doubao](https://img.shields.io/badge/GET-Doubao-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://bytedance-doubao-chatbot.github.io/.github/)
 
 Sign in if the screen asks. A guest thread may vanish when you close the tab. An account keeps history and the voice you were in the middle of.
 
